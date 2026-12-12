@@ -201,7 +201,7 @@ h1 em, h2 em { color: #709b3e; font-style: normal; }
 .screenshot-fallback p { max-width: 280px; margin: 0; font-size: 12px; line-height: 1.5; }
 .screenshot-fallback a { display: inline-flex; align-items: center; gap: 6px; margin-top: 3px; color: #273b2d; font-size: 11px; font-weight: 700; }
 .project-mint { --art-bg: #e1eee2; --art-accent: #55845c; --art-soft: #c3dec3; }
-.project-blue { --art-bg: #e2eaf4; --art-accent: #577aa3; --art-soft: #c5d8ec; }
+.project-blue { --art-bg: #e6eaf1; --art-accent: #b4874b; --art-soft: #d9c7a5; }
 .project-violet { --art-bg: #ece8f7; --art-accent: #786aab; --art-soft: #d6d0ed; }
 .project-amber { --art-bg: #f5edda; --art-accent: #9e7e37; --art-soft: #ead8a7; }
 .project-coral { --art-bg: #f5e5df; --art-accent: #b66f5a; --art-soft: #edcfc3; }

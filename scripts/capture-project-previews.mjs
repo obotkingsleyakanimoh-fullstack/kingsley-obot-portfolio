@@ -8,7 +8,7 @@ import sharp from 'sharp';
 
 const projects = [
   { id: 'pharmaivo', name: 'Pharmaivo', url: 'https://pharmaivo.com/' },
-  { id: 'techmatrix', name: 'TechMatrix Arena', url: 'https://techmatrixarena.com/' },
+  { id: 'carfully', name: 'Carfully', url: 'https://carfully.com.ng/' },
   { id: 'jobready', name: 'JobReady Africa', url: 'https://jobreadyafrica.com/' },
   { id: 'satoshivault', name: 'SatoshiVault', url: 'https://satoshivault.online/' },
   { id: 'again', name: 'Again Market', url: 'https://again-marketplace.vercel.app/' },
